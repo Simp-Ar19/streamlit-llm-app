@@ -45,9 +45,9 @@ st.divider()
 
 #入力フォーム
 user_input = st.text_area(
-    "質問を入力してください:", 
-    placeholder="例: 健康的な朝食のアイデアを教えてください。"
-    height=150
+    label="相談内容を入力してください。",
+    placeholder="例: 健康的な朝食のアイデアを教えてください。",
+    height=150,
 )
 
 #実行ボタン
